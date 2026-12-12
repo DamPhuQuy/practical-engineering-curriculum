@@ -1,0 +1,4 @@
+interface:
+  display_name: "Practical Engineering Curriculum"
+  short_description: "Build hands-on engineering lessons and learning paths"
+  default_prompt: "Use $practical-engineering-curriculum to design a practice-first engineering lesson with a testable outcome, a debugging task and an independent challenge."

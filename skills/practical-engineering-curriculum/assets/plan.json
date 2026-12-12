@@ -1,0 +1,55 @@
+{
+  "budget": 55,
+  "target": 80,
+  "outcomes": [
+    "trace",
+    "repair",
+    "reserve"
+  ],
+  "modules": [
+    {
+      "id": "model",
+      "needs": [],
+      "practice": 10,
+      "theory": 5,
+      "overhead": 5,
+      "teaches": [
+        "trace"
+      ],
+      "checks": {
+        "trace": "Trace the 200 ms case and explain both sides of the boundary."
+      }
+    },
+    {
+      "id": "debug",
+      "needs": [
+        "model"
+      ],
+      "practice": 18,
+      "theory": 3,
+      "overhead": 0,
+      "teaches": [
+        "repair"
+      ],
+      "checks": {
+        "repair": "Show the failing case, fix the predicate and pass both equality and one millisecond over."
+      }
+    },
+    {
+      "id": "transfer",
+      "needs": [
+        "debug"
+      ],
+      "practice": 12,
+      "theory": 2,
+      "overhead": 0,
+      "teaches": [
+        "reserve"
+      ],
+      "checks": {
+        "reserve": "Adapt the guard for a response reserve and justify a decision that changes when the reserve increases.",
+        "trace": "After a break, recompute the three-attempt bound from memory."
+      }
+    }
+  ]
+}
